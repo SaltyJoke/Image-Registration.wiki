@@ -1,4 +1,4 @@
-The goal of the Image-Registration project is to create a JavaScript library for [Image Registration](https://en.wikipedia.org/wiki/Image_registration).
+The goal of the Image-Registration project is to create a JavaScript/TypeScript test program for [Image Registration](https://en.wikipedia.org/wiki/Image_registration).
 
 The first release goal is
 * Register two grayscale images of same modality
